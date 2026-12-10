@@ -55,7 +55,7 @@ pip install -r requirements.txt
 ```
 
 ### Configuration
-1. Create `.env` file
+1. Copy `.env.example` to a local `.env` file
 2. Add your OpenAI API key
 ```
 OPENAI_API_KEY=your_api_key_here
